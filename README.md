@@ -46,5 +46,5 @@ Make sure you have **Python 3.x** installed on your machine.
    python main.py
    ```
 
-###👤 Author
+### Author
 Developed with ❤️ by Mariam Shahzadi
